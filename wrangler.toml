@@ -1,0 +1,18 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "mshots-proxy"
+main = "src/index.js"
+compatibility_date = "2025-05-01"
+
+# 可选：绑定自定义域名
+# 建议绑定后，将网址站的截图 API 地址改为：
+# https://mshots.你的域名.com/mshots/v1/%host%?w=%width%&h=%height%
+#
+# routes = [
+#   { pattern = "mshots.你的域名.com/*", custom_domain = true }
+# ]
+
+# 可选：清除缓存的密钥（不设则禁用 /purge 端点）
+# 部署后在 Cloudflare Dashboard → Settings → Variables 中添加 PURGE_TOKEN
+# 或在本地 .dev.vars 中设置
+[vars]
+# PURGE_TOKEN = "your-secret-token"

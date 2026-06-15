@@ -1,0 +1,7 @@
+# 域名列表（每行一个，不含 http://）
+# 以 # 开头的行会被忽略
+#
+# 示例：
+www.iotheme.cn
+github.com
+google.com
